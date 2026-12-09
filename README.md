@@ -9,4 +9,6 @@ Built for speed and tested on real, older machines: give an old PC a fast, clean
 - **Small Linux tools:** [linux-tools](https://github.com/xiralinux-lab/linux-tools)
 - **Videos:** [Linux Labs on YouTube](https://www.youtube.com/@linux_labs)
 
+<br><br>
+
 ![xiralinux desktop](desktop.png)
