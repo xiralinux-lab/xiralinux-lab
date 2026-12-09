@@ -1,6 +1,6 @@
 <img src="logo.svg" alt="xiralinux" width="260">
 
-<br><br>
+<br>
 
 **xiralinux is a lightweight Debian 12 + Openbox live ISO made by Ben Santora.**
 Built for speed and tested on real, older machines: give an old PC a fast, clean desktop and keep it out of the landfill.
