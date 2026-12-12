@@ -1,4 +1,4 @@
-<img src="logo.svg" alt="xiralinux" width="260">
+<!--img src="logo.svg" alt="xiralinux" width="260"-->
 
 <br>
 
