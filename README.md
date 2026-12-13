@@ -10,6 +10,7 @@ Built for speed and tested on real, older machines: give an old PC a fast, clean
 - **Build recipe:** [xiralinux](https://github.com/xiralinux-lab/xiralinux)
 - **Small Linux tools:** [linux-tools](https://github.com/xiralinux-lab/linux-tools)
 - **Videos:** [Linux Labs on YouTube](https://www.youtube.com/@linux_labs)
+- **Articles by Ben Santora:** [Coder Legion](https://coderlegion.com/user/Ben+Santora)
 
 <br><br>
 
