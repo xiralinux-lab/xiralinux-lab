@@ -5,6 +5,7 @@
 **xiralinux is a lightweight Debian 12 + Openbox live ISO made by Ben Santora.**
 Built for speed and tested on real, older machines: give an old PC a fast, clean desktop and keep it out of the landfill.
 Built on Debian 12, which is supported until 2028. A Debian 13 edition is planned.
+Want Debian 13? See xiralinux V3: https://xiralinux.pages.dev/v3
 
 - **Website:** https://xiralinux.pages.dev
 - **Download V2:** [SourceForge](https://sourceforge.net/projects/xiralinux/files/latest/download)
