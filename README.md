@@ -11,7 +11,7 @@ Want Debian 13? See xiralinux V3: https://xiralinux.pages.dev/v3
 - **Download V2:** [SourceForge](https://sourceforge.net/projects/xiralinux/files/latest/download)
 - **Build recipe:** [xiralinux](https://github.com/xiralinux-lab/xiralinux)
 - **Small Linux tools:** [linux-tools](https://github.com/xiralinux-lab/linux-tools)
-- **Contact:** questions, problems, or anything about xiralinux: email [tekk73@proton.me](mailto:tekk73@proton.me)
+- **Contact:** questions, problems, or anything about xiralinux: [open an issue](https://github.com/xiralinux-lab/xiralinux/issues)
 
 <br><br>
 
